@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Kelas 1 TRPL C</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f0f4f8;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #34495e;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 12px;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            color: #f39c12;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 0 15px;
+        }
+
+        section {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 5px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #3498db;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        ul {
+            margin-left: 25px;
+            margin-top: 10px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+        .info-box {
+            background-color: #e8f4f8;
+            padding: 12px;
+            border-left: 4px solid #3498db;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+
+<!-- ============= HEADER ============= -->
+<header>
+    <h1> Website Kelas 1 TRPL C</h1>
+    <p>Politeknik Negeri Bangka Belitung — Teknologi Rekayasa Perangkat Lunak</p>
+    <p>Penyusun: Arpin Derrysyah | NIM: 10626062</p>
+</header>
+
+<!-- ============= NAVIGASI ============= -->
+<nav>
+    <a href="#beranda">Beranda</a>
+    <a href="#jadwal">Jadwal Matkul</a>
+    <a href="#pengurus">Pengurus Kelas</a>
+    <a href="#tugas">Daftar Tugas</a>
+    <a href="#materi">Materi Kuliah</a>
+    <a href="#rencana">Rencana Kegiatan</a>
+</nav>
+
+<!-- ============= KONTEN ============= -->
+<main>
+
+<!-- === BERANDA === -->
+<section id="beranda">
+    <h2>Selamat Datang Mahasiswa 1 TRPL C</h2>
+    <p>Ini website resmi kelas <strong>1 TRPL C</strong>
+    <div class="info-box">
+        <strong> Periode:</strong> 27 Agustus 2026 — 11 September 2026<br>
+        <strong> Tempat:</strong> Polman Negeri Babel, Sungailiat, Bangka
+    </div>
+</section>
+
+<!-- === JADWAL MATKUL === -->
+<section id="jadwal">
+    <h2> Jadwal Mata Kuliah</h2>
+    <p>Berikut adalah jadwal perkuliahan kelas 1 TRPL C:</p>
+
+    <table>
+        <tr>
+            <th>Hari</th>
+            <th>Jam</th>
+            <th>Mata Kuliah</th>
+            <th>Ruangan</th>
+        </tr>
+        <tr>
+            <td>Senin</td>
+            <td>07:30 - 12:00</td>
+            <td>Algoritma Pemrograman Dasar</td>
+            <td>Lantai 2 Lab 2</td>
+        </tr>
+        <tr>
+            <td>Selasa</td>
+            <td>07:30 - 12.00</td>
+            <td>Pengenalan Basis Data</td>
+            <td>Lantai 3 Lab 8</td>
+        </tr>
+        <tr>
+            <td>Rabu</td>
+            <td>07:30 - 09:10</td>
+            <td>Pendidikan Agama</td>
+            <td>Lantai 4 Ruang 4 I</td>
+            <td>09:30 - 11:10</td>
+            <td>Pengenalan Rekayasa Perangkat Lunak</td>
+            <td>Lantai 3 Ruang 3 E</td>
+            <td>11:20 - 14:40</td>
+            <td>Pengenalan Data Elektronik</td>
+        </tr>
+        <tr>
+            <td>Kamis</td>
+            <td>07.30 - 09.10</td>
+            <td>Matematika Diskrit</td>
+            <td>Lantai 4 Ruang 4 E</td>
+            <td>intrapersonal dan interpersonal skill 1</td>
+            <td>ruang kosong</td>
+        </tr>
+        <tr>
+            <td>Jumat</td>
+            <td>07.30 - 12.00</td>
+            <td>Pemrograman Web Dasar</td>
+            <td>Lantai 2 Lab 1</td>
+            <td>13:00 - 14:40</td>
+            <td>Pendidikan Pancasila</td>
+            <td>Lantai 4 Ruang 4 I</td>
+
+        </tr>
+    </table>
+
+    <p style="margin-top: 10px; font-size: 14px; color: #666;">* Jadwal dapat berubah sewaktu-waktu</p>
+</section>
+
+<!-- === PENGURUS KELAS === -->
+<section id="pengurus">
+    <h2> Struktur Pengurus Kelas</h2>
+    <ul>
+        <li><strong>Ketua Mahasiswa:</strong> [Alif]</li>
+        <li><strong>Wakil Mahasiswa:</strong> [Reyga]</li>
+        <li><strong>Dosen Wali:</strong> Bradika Almandin Wisesa, M. Kom</li>
+    </ul>
+    <p style="margin-top: 10px; font-size: 14px; color: #666;">* Lengkapi dengan data pengurus kelas asli</p>
+</section>
+
+<!-- === DAFTAR TUGAS === -->
+<section id="tugas">
+    <h2> Daftar Tugas Perkuliahan</h2>
+    <table>
+        <tr>
+            <th>No</th>
+            <th>Mata Kuliah</th>
+            <th>Judul Tugas</th>
+            <th>Batas Waktu</th>
+            <th>Status</th>
+        </tr>
+        <tr>
+        
+        </tr>
+        <tr>
+          
+        </tr>
+    </table>
+</section>
+
+<!-- === MATERI KULIAH === -->
+<section id="materi">
+    <h2>📂 Materi Perkuliahan</h2>
+    <p>Silakan akses materi perkuliahan melalui link berikut:</p>
+    <div class="info-box">
+        <strong>📁 Google Drive Materi:</strong>
+        <br><br>
+        <a href="#" target="_blank" style="color: #3498db; text-decoration: underline;">https://drive.google.com/drive/folders/18alnFWTcAbvvVDDkAt8prAEZlpAJ2PMP?usp=sharing</a>
+        <br><br>
+    </div>
+</section>
+
+<!-- === RENCANA KEGIATAN === -->
+<section id="rencana">
+    <h2>⏳ Rencana Waktu Pelaksanaan Proyek</h2>
+    <table>
+        <tr>
+            <th>No</th>
+            <th>Tahap Kegiatan</th>
+            <th>Uraian Tugas</th>
+            <th>Jam</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Koordinasi & Pengumpulan Data</td>
+            <td>Berkomunikasi dengan pengurus kelas untuk mengumpulkan data jadwal</td>
+            <td>5</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Perancangan Layout & Struktur</td>
+            <td>Merancang sketsa tampilan halaman utama dan daftar tugas</td>
+            <td>4</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>Pengkodean (HTML & CSS)</td>
+            <td>Membuat struktur halaman dan tampilan menggunakan HTML & CSS</td>
+            <td>12</td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>Integrasi Fitur & Konten</td>
+            <td>Memasukkan biodata, foto, link Drive materi, dan daftar tugas</td>
+            <td>3</td>
+        </tr>
+        <tr>
+            <td>5</td>
+            <td>Uji Coba & Pengumpulan Feedback</td>
+            <td>Membagikan ke teman sekelas untuk dicoba dan diberi masukan</td>
+            <td>3</td>
+        </tr>
+        <tr>
+            <td>6</td>
+            <td>Perbaikan & Finishing</td>
+            <td>Memperbaiki tampilan berdasarkan masukan</td>
+            <td>3</td>
+        </tr>
+        <tr>
+            <td>7</td>
+            <td>Penyusunan Laporan & Bukti</td>
+            <td>Mengumpulkan source code, screenshot, dan laporan akhir</td>
+            <td>3</td>
+        </tr>
+        <tr style="font-weight: bold; background: #e8f4f8;">
+            <td colspan="3" style="text-align: right;">TOTAL JAM KEGIATAN</td>
+            <td>33</td>
+        </tr>
+    </table>
+</section>
+
+</main>
+
+<!-- ============= FOOTER ============= -->
+<footer>
+    <p>Website Kelas 1 TRPL C — Dibuat oleh Arpin Derrysyah (10626062)</p>
+    <p>Mata Kuliah: Intrapersonal dan Interpersonal Skill | September 2026</p>
+</footer>
+
+</body>
+</html>
